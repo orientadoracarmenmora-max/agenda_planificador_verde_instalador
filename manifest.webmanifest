@@ -6,8 +6,8 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#fafbf6",
-  "theme_color": "#758346",
+  "background_color": "#FAF8F4",
+  "theme_color": "#596B57",
   "icons": [
     {
       "src": "assets/icons/icon-192-verde-morado.png",
